@@ -1,0 +1,121 @@
+column,source,dtype,description,% missing (regular),% missing (postseason)
+game_pk,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+game_date,raw Statcast,datetime64[us],Statcast field (see Baseball Savant documentation),0.0,0.0
+game_year,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+game_type,raw Statcast,string,Statcast field (see Baseball Savant documentation),0.0,0.0
+home_team,raw Statcast,string,Statcast field (see Baseball Savant documentation),0.0,0.0
+away_team,raw Statcast,string,Statcast field (see Baseball Savant documentation),0.0,0.0
+inning,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+inning_topbot,raw Statcast,string,Statcast field (see Baseball Savant documentation),0.0,0.0
+at_bat_number,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+pitch_number,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+pitcher,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+player_name,raw Statcast,string,Statcast field (see Baseball Savant documentation),0.0,0.0
+batter,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+p_throws,raw Statcast,string,Statcast field (see Baseball Savant documentation),0.0,0.0
+stand,raw Statcast,string,Statcast field (see Baseball Savant documentation),0.0,0.0
+balls,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+strikes,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+outs_when_up,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+on_1b,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+on_2b,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+on_3b,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+home_score,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+away_score,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+bat_score,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+fld_score,raw Statcast,int64,Statcast field (see Baseball Savant documentation),0.0,0.0
+pitch_type,raw Statcast,string,Statcast field (see Baseball Savant documentation),0.37,0.0
+pitch_name,raw Statcast,string,Statcast field (see Baseball Savant documentation),0.37,0.0
+release_speed,raw Statcast,float64,Statcast field (see Baseball Savant documentation),0.36,0.0
+release_spin_rate,raw Statcast,float64,Statcast field (see Baseball Savant documentation),0.61,0.05
+spin_axis,raw Statcast,float64,Statcast field (see Baseball Savant documentation),0.61,0.05
+release_extension,raw Statcast,float64,Statcast field (see Baseball Savant documentation),0.37,0.0
+release_pos_x,raw Statcast,float64,Statcast field (see Baseball Savant documentation),0.36,0.0
+release_pos_z,raw Statcast,float64,Statcast field (see Baseball Savant documentation),0.36,0.0
+pfx_x,raw Statcast,float64,Statcast field (see Baseball Savant documentation),0.38,0.0
+pfx_z,raw Statcast,float64,Statcast field (see Baseball Savant documentation),0.36,0.0
+zone,raw Statcast,float64,Statcast field (see Baseball Savant documentation),0.37,0.0
+plate_x,raw Statcast,float64,Statcast field (see Baseball Savant documentation),0.37,0.0
+plate_z,raw Statcast,float64,Statcast field (see Baseball Savant documentation),0.37,0.0
+sz_top,raw Statcast,float64,Statcast field (see Baseball Savant documentation),0.37,0.0
+sz_bot,raw Statcast,float64,Statcast field (see Baseball Savant documentation),0.37,0.0
+description,raw Statcast,string,Statcast field (see Baseball Savant documentation),0.0,0.0
+type,raw Statcast,string,Statcast field (see Baseball Savant documentation),0.0,0.0
+events,raw Statcast,string,Statcast field (see Baseball Savant documentation),74.28,74.45
+bb_type,raw Statcast,string,Statcast field (see Baseball Savant documentation),82.47,83.01
+launch_speed,raw Statcast,float64,Statcast field (see Baseball Savant documentation),66.92,67.43
+launch_angle,raw Statcast,float64,Statcast field (see Baseball Savant documentation),66.86,67.37
+estimated_woba_using_speedangle,raw Statcast,float64,Statcast field (see Baseball Savant documentation),74.57,74.72
+woba_value,raw Statcast,float64,Statcast field (see Baseball Savant documentation),74.28,74.45
+woba_denom,raw Statcast,float64,Statcast field (see Baseball Savant documentation),74.43,74.52
+delta_run_exp,raw Statcast,float64,Statcast field (see Baseball Savant documentation),0.34,0.0
+delta_home_win_exp,raw Statcast,float64,Statcast field (see Baseball Savant documentation),0.0,0.0
+season_phase,built here,str,regular or postseason,0.0,0.0
+pitch_uid,built here,str,idempotent pitch id: game_pk-at_bat_number-pitch_number,0.0,0.0
+pa_id,built here,str,idempotent plate-appearance id: game_pk-at_bat_number,0.0,0.0
+pitching_team,built here,str,team of the pitcher (home team pitches in the top half),0.0,0.0
+batting_team,built here,str,team of the batter,0.0,0.0
+is_jays,built here,int64,1 if Toronto is pitching,0.0,0.0
+team_game,built here,str,game_pk_pitchingteam,0.0,0.0
+outing_id,built here,str,game_pk_pitcher,0.0,0.0
+series,built here,str,Regular season / Wild Card / Division Series / League Championship / World Series,0.0,0.0
+is_first_pitcher,built here,int64,1 if the pitcher was his team's first pitcher that game,0.0,0.0
+rs_appearances,built here,int64,regular-season games pitched,0.0,0.0
+rs_starts,built here,int64,regular-season games as first pitcher,0.0,0.0
+rs_start_share,built here,float64,rs_starts / rs_appearances,0.0,0.0
+is_relief_any,built here,int64,not the first pitcher (all relievers),0.0,0.0
+is_rs_starter,built here,int64,rs_start_share >= 0.5,0.0,0.0
+is_relief_spec,built here,int64,report's reliever rule: not first pitcher AND rs_start_share < 0.5,0.0,0.0
+pitcher_role,built here,str,starter / starter in relief / reliever,0.0,0.0
+is_bunt,built here,int64,bunt attempt,0.0,0.0
+is_swing,built here,int64,swing (bunts excluded),0.0,0.0
+is_whiff,built here,int64,swing and miss incl. foul tip,0.0,0.0
+is_in_play,built here,int64,ball in play,0.0,0.0
+is_called_strike,built here,int64,called strike,0.0,0.0
+is_strike,built here,int64,Statcast type S or X,0.0,0.0
+is_ball,built here,int64,Statcast type B,0.0,0.0
+is_automatic,built here,int64,pitch-clock automatic ball/strike (no pitch thrown),0.0,0.0
+location_error,built here,int64,impossible plate coordinates (tracking error),0.0,0.0
+is_tracked_pitch,built here,int64,real pitch with type and location,0.0,0.0
+is_analysis_pitch,built here,int64,tracked and not a bunt: default filter for pitch-level analysis,0.0,0.0
+in_zone,built here,float64,Statcast zone 1-9 (blank if untracked),0.37,0.0
+out_of_zone,built here,float64,Statcast zone 11-14,0.37,0.0
+is_chase,built here,float64,swing on out-of-zone pitch (blank if in zone),50.84,50.07
+is_zone_swing,built here,float64,swing on in-zone pitch (blank if out of zone),49.74,50.16
+is_called_strike_on_take,built here,float64,called strike when no swing (blank on swings),47.96,48.77
+dist_off_zone_in,built here,float64,"inches outside the box |x|<=0.83 ft, sz_bot-r..sz_top+r, r = ball radius (0 inside)",0.37,0.0
+miss_dist_in,built here,float64,dist_off_zone_in on out-of-zone pitches,50.77,49.99
+dist_bin,built here,string,report bins of distance (out-of-zone pitches),50.77,49.99
+dist_band,built here,string,0-4 / 4-9 / 9+ in (out-of-zone pitches),50.77,49.99
+attack_zone,built here,string,Savant-style heart / shadow / chase / waste,0.37,0.0
+pitch_type_clean,built here,string,"pitch_type with SV->CU, FO->FS",0.37,0.0
+pitch_class,built here,string,fastball / cutter / breaking / splitter/changeup / other,0.37,0.0
+is_secondary,built here,int64,"SL, ST, CU, KC, CH, FS",0.0,0.0
+horizontal_in,built here,float64,"horizontal movement, in, + = arm side",0.38,0.0
+vertical_in,built here,float64,"induced vertical movement, in",0.36,0.0
+horz_break_in,built here,float64,|horizontal_in|,0.38,0.0
+count,built here,str,balls-strikes before the pitch,0.0,0.0
+count_state,built here,str,ahead / even / behind (pitcher view),0.0,0.0
+is_even_count,built here,int64,"0-0, 1-1, 2-2",0.0,0.0
+fell_behind,built here,float64,ball thrown in an even count (blank if not even count),56.04,55.84
+is_late,built here,int64,inning 7+,0.0,0.0
+base_state,built here,str,runners: 1st 2nd 3rd as 0/1,0.0,0.0
+score_diff_pitching,built here,int64,fielding score minus batting score,0.0,0.0
+pa_final_pitch,built here,int64,1 on the last pitch of the PA (one row per PA),0.0,0.0
+pa_event,built here,string,PA result,0.04,0.09
+pa_pitcher,built here,int64,pitcher credited with the PA (last pitch),0.0,0.0
+pa_is_relief_spec,built here,int64,reliever rule for the credited pitcher,0.0,0.0
+pa_n_pitches,built here,int64,pitches in the PA,0.0,0.0
+pa_complete,built here,int64,PA ended with a recorded result,0.0,0.0
+pa_walk,built here,int64,walk (not intentional),0.0,0.0
+pa_hbp,built here,int64,hit by pitch,0.0,0.0
+pa_strikeout,built here,int64,strikeout,0.0,0.0
+pa_reached_3_balls,built here,int64,PA reached a three-ball count,0.0,0.0
+run_value_p,built here,float64,-delta_run_exp (pitcher side),0.34,0.0
+xwoba_contact,built here,float64,expected wOBA on balls in play,82.61,83.24
+is_hr,built here,int64,home run,0.0,0.0
+team_game_seq,built here,int64,"team's game number within its season phase, by date",0.0,0.0
+rest_days,built here,float64,days since previous appearance (both phases),4.83,0.0
+entered_mid_inning,built here,int64,outing began with outs or runners on,0.0,0.0
+prev_pitch_secondary,built here,float64,previous pitch in the PA was a secondary,25.73,25.59
+prior_pa_vs_batter,built here,int64,"earlier PAs vs this batter, same phase",0.0,0.0
