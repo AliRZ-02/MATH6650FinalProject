@@ -218,3 +218,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+statcast_2025.csv
+statcast_2025.csv.gz
+cleaned_regular_season_2025.csv
