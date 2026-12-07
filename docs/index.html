@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toronto Bullpen Brief, 2025 Postseason</title>
+<meta name="description" content="Executive brief on the Toronto Blue Jays bullpen in the 2025 postseason. Toronto&rsquo;s bullpen drew fewer chases from the seventh inning on.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<a class="skip-link" href="#brief">Skip to the brief</a>
+
+<header class="masthead">
+  <div class="wrap masthead__row">
+    <a class="masthead__title" href="#brief">Toronto Bullpen Brief <span>2025 Postseason</span></a>
+    <nav class="masthead__nav" aria-label="Sections">
+      <a href="#brief">Brief</a>
+      <a href="#diagnosis">Diagnosis</a>
+      <a href="#counts-and-home-runs">Counts and home runs</a>
+      <a href="#tools">Tools</a>
+      <a href="#audit">Audit</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ Section 1: Executive Brief ============ -->
+<section class="section section--brief" id="brief" aria-labelledby="brief-title">
+  <div class="wrap">
+
+    <h1 id="brief-title">Toronto&rsquo;s bullpen drew fewer chases from the seventh inning on</h1>
+
+    <!-- The strip is positioned by CSS from the V2 values in its style attribute. -->
+    <div class="main-number">
+      <div>
+        <h2 class="main-number__label">Adjusted chase rate, 7th inning on</h2>
+        <p class="main-number__value">&minus;7.9 <small>percentage points</small></p>
+      </div>
+      <div class="main-number__range">
+        <div class="strip" role="img" aria-label="Estimate minus 7.9 percentage points, Bonferroni-adjusted 95% interval minus 14.1 to minus 1.7 across 7 tests. Zero means no gap to the other bullpens." style="--lo:-14.0871;--hi:-1.7359;--est:-7.9115"><i class="strip__range"></i><i class="strip__dot"></i></div>
+        <p>Bonferroni-adjusted 95% interval &minus;14.1 to &minus;1.7<br>Adjusted p&nbsp;=&nbsp;0.008 &middot; 429 late pitches outside the zone</p>
+      </div>
+      <div class="main-number__basis">
+        <p>From the 7th inning on, Toronto&rsquo;s relievers drew fewer chases&mdash;swings at pitches outside the strike zone&mdash;than the other 11 playoff bullpens, adjusted for location, pitch type, count, hitter habit and pitcher skill using regular-season baselines.</p>
+        <p>Regular-season starters who pitched in relief are left out for every team.</p>
+      </div>
+    </div>
+
+    <div class="findings">
+      <article class="finding">
+        <h3>Hitters laid off late breaking and offspeed pitches</h3>
+        <p>The chase drop was clearest on late breaking and offspeed pitches (&minus;10.0 pts, adjusted p&nbsp;=&nbsp;0.019), while Toronto kept throwing them (+4.0 pts, adjusted p&nbsp;=&nbsp;0.31).</p>
+        <a class="more" href="#diagnosis">See where it happened</a>
+      </article>
+
+      <article class="finding">
+        <h3>Late relievers fell behind in the count more often</h3>
+        <p>They threw more balls in even counts (+7.2 pts, adjusted p&nbsp;=&nbsp;0.07) and reached three balls more often (+7.8 pts, adjusted p&nbsp;=&nbsp;0.13); both are moderate evidence.</p>
+        <a class="more" href="#counts-and-home-runs">See the count evidence</a>
+      </article>
+
+      <article class="finding">
+        <h3>Four two-strike breaking balls over the heart became home runs</h3>
+        <p>Separately, all four late two-strike breaking-ball home runs crossed the heart of the zone (4 of 4 vs. 1 of 18 pitches that worked).</p>
+        <a class="more" href="#pitch-map">See the pitch map</a>
+      </article>
+    </div>
+
+    <p class="not-established"><b>Not established: a cost in runs.</b> Across all relief pitches, Toronto&rsquo;s gap to the other bullpens was &minus;10.36 runs (95% interval &minus;27.65 to +6.94, p&nbsp;=&nbsp;0.22).</p>
+  </div>
+</section>
+
+<!-- ============ Section 2: Diagnosis (charts_findings.js) ============ -->
+<section class="section" id="diagnosis" aria-labelledby="diagnosis-title">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="diagnosis-title">Where the late chase gap appeared</h2>
+      <p>Each pitcher is compared with his own regular season, then Toronto&rsquo;s change is set against the other 11 playoff bullpens.</p>
+    </div>
+
+    <article class="panel" id="card-splits">
+      <div class="panel__head">
+        <h3 class="panel__title">The late gap was clearest on breaking and offspeed pitches</h3>
+      </div>
+      <div class="chart" id="chart-where" style="--h:308px"></div>
+      <div class="fact-bar" aria-label="Supporting late-inning figures">
+        <div><span>Edge pitches, 0&ndash;4 in. outside (7th on)</span><b>Toronto 35%</b> (63 of 180) vs. <b>other bullpens 49%</b> (257 of 520)</div>
+        <div><span>Late strike rate (7th on, 781 pitches)</span><b>&minus;7.6 pts</b> vs. other bullpens (p&nbsp;&lt;&nbsp;0.001)</div>
+      </div>
+      <p class="panel__note">Pitch counts in parentheses. Bars show 95% intervals with Bonferroni correction for seven tests. Filled dots have adjusted p&nbsp;&lt;&nbsp;0.05. The splits were chosen after exploring the data; hitters may also be more patient in the postseason.</p>
+    </article>
+
+    <p class="inline-callout"><b>Across all innings:</b> Toronto&rsquo;s relievers lost 3.7 points of adjusted chase rate against their own regular season&mdash;the largest drop among all 12 playoff bullpens (#1 of 12; still #1 at &minus;2.4 pts with starters used in relief included).</p>
+
+    <div class="drawers drawers--section">
+      <details class="drawer" id="drawer-ranking">
+        <summary>Compare all 12 bullpens (all innings, vs. own regular season)</summary>
+        <div class="drawer__body">
+          <article class="panel panel--flat" id="card-ranking">
+            <div class="panel__head">
+              <h3 class="panel__title">Toronto had the largest bullpen chase drop across all innings</h3>
+              <div class="tabs" role="group" aria-label="Show all-reliever overlay" id="ranking-rule">
+                <button type="button" aria-pressed="true" data-overlay="false">Main rule only</button>
+                <button type="button" aria-pressed="false" data-overlay="true">+ Overlay all relievers</button>
+              </div>
+            </div>
+            <div class="rank" aria-live="polite">
+              <p class="rank__value" id="rank-value"></p>
+              <p class="rank__text" id="rank-text"></p>
+            </div>
+            <div class="chart" id="chart-ranking" style="--h:340px"></div>
+            <ul class="legend" id="ranking-legend" aria-label="Legend">
+              <li><i class="key key--heart"></i>Toronto, main rule (95% interval)</li>
+              <li><i class="key key--grey"></i>Other bullpens, main rule (95% interval)</li>
+              <li data-overlay-legend hidden><i class="key key--diamond"></i>All relievers incl. starters in relief (estimate only)</li>
+            </ul>
+            <p class="panel__note">Each bullpen is compared against its own regular season across all innings, which is not the late gap of &minus;7.9 pts. Bars show 95% intervals under the main reliever rule and many overlap, so the rank orders estimates only. <span data-overlay-note hidden>Open diamonds add point estimates with regular-season starters used in relief counted; clustered intervals are omitted for that overlay because wild-card teams played only 2&ndash;3 games.</span></p>
+          </article>
+        </div>
+      </details>
+
+      <details class="drawer" id="drawer-eda">
+        <summary>Staff screen by inning and five measures (all pitchers)</summary>
+        <div class="drawer__body">
+          <article class="panel panel--flat" id="card-eda">
+            <div class="panel__head">
+              <h3 class="panel__title">
+                <span data-view="inning">Toronto&rsquo;s strike-rate drop sat late in games</span>
+                <span data-view="screen" hidden>Toronto&rsquo;s staff lost strikes and chases relative to the other playoff staffs</span>
+              </h3>
+              <div class="tabs" role="group" aria-label="Choose a view" data-tabs="card-eda">
+                <button type="button" aria-pressed="true" data-show="inning">By inning</button>
+                <button type="button" aria-pressed="false" data-show="screen">Five measures</button>
+              </div>
+            </div>
+            <div class="chart" id="chart-inning" data-view="inning" style="--h:360px"></div>
+            <div class="chart" id="chart-screen" data-view="screen" style="--h:360px" hidden></div>
+            <p class="panel__note" data-view="inning">All pitchers, each against his own regular season. The shaded band is Toronto&rsquo;s 95% range. From the 7th on, relievers threw 69% to 77% of Toronto&rsquo;s pitches in each inning.</p>
+            <p class="panel__note" data-view="screen" hidden>All pitchers, all innings. Bars show 95% intervals with Bonferroni correction for five tests. Filled dots have adjusted p&nbsp;&lt;&nbsp;0.05. CSW is called strikes plus whiffs.</p>
+          </article>
+        </div>
+      </details>
+
+      <details class="drawer" id="drawer-checks">
+        <summary>Robustness checks and regular-season luck check</summary>
+        <div class="drawer__body">
+          <div class="grid grid--wide-left">
+            <article class="panel panel--flat" id="card-checks">
+              <div class="panel__head">
+                <h3 class="panel__title">The late gap held up across splits, though the Yankees series alone was not clear</h3>
+              </div>
+              <div class="chart" id="chart-checks" style="--h:320px"></div>
+              <p class="panel__note">Bars show single-check 95% intervals (not Bonferroni-adjusted, since these re-slice the same games). Open dots mark intervals that include zero. The dotted line is the main result (&minus;7.9, or &minus;10.0 for breaking and offspeed). &ldquo;One reliever left out&rdquo; re-estimates the gap eight times, dropping one reliever each time.</p>
+            </article>
+
+            <article class="panel panel--flat" id="card-luck">
+              <div class="panel__head">
+                <h3 class="panel__title">Only 1.6% of regular-season 18-game stretches fell as far as Toronto did</h3>
+              </div>
+              <div class="chart" id="chart-luck" style="--h:320px"></div>
+              <p class="panel__note">4,292 overlapping stretches of 18 consecutive regular-season games, each bullpen against its own season level across all innings. This measures regular-season all-innings variation, not postseason variation, so chance is unlikely but not ruled out.</p>
+            </article>
+          </div>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Section 3: Counts and home runs (charts_findings.js) ============ -->
+<section class="section" id="counts-and-home-runs" aria-labelledby="counts-title">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="counts-title">Relievers fell behind more often. Separately, four breaking balls caught the heart of the zone.</h2>
+      <p>These are two separate findings: the count evidence is moderate, the home-run review describes four pitches, and an overall run cost is not established.</p>
+    </div>
+
+    <div class="grid grid--pitch-focus">
+      <div class="stack stack--top">
+        <article class="panel" id="card-counts">
+          <div class="panel__head">
+            <h3 class="panel__title">Relievers fell behind more often, with no sign of a cutback in chase pitches</h3>
+          </div>
+          <div class="chart" id="chart-counts" style="--h:216px"></div>
+          <div class="fact-bar fact-bar--stack" aria-label="Rough 18-game count totals">
+            <div><span>Extra balls in even counts (18 games)</span><b>about 25</b> (approx. 95% range 4 to 46)</div>
+            <div><span>Extra three-ball plate appearances</span><b>about 15</b> (approx. 95% range 1 to 28)</div>
+          </div>
+          <p class="panel__note">7th inning on, sample sizes in parentheses. Bars show 95% intervals with Bonferroni correction for three tests; all adjusted p-values exceed 0.05 (moderate evidence only). Trust the direction, not the exact count.</p>
+        </article>
+
+        <details class="drawer drawer--card" id="drawer-runs">
+          <summary>Full run-value breakdown (overall cost not established)</summary>
+          <div class="drawer__body">
+            <div class="table-scroll">
+              <table class="data" id="table-runs">
+                <caption>Runs from the pitcher&rsquo;s side. Negative means runs lost.</caption>
+                <thead><tr><th scope="col">Pitches (n)</th><th scope="col">Toronto<br>vs. expected</th><th scope="col">Others,<br>scaled</th><th scope="col">Difference</th><th scope="col">95% range</th><th scope="col">p-value</th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <p class="panel__note">Others are scaled to Toronto&rsquo;s number of pitches. Across all relief pitches, the &minus;10.36 run gap includes zero (p&nbsp;=&nbsp;0.22). Late two-strike breaking balls show a gap (&minus;9.42, p&nbsp;=&nbsp;0.01) that shrinks to &minus;3.80 (p&nbsp;=&nbsp;0.10) without the four home runs.</p>
+          </div>
+        </details>
+      </div>
+
+      <article class="panel panel--featured" id="pitch-map">
+        <div class="panel__head">
+          <h3 class="panel__title">All four late two-strike breaking-ball home runs crossed the heart of the zone</h3>
+        </div>
+        <div class="callout-pair" aria-label="Over the heart of the zone comparison">
+          <div class="callout-stat callout-stat--alert">
+            <b>4 of 4</b>
+            <span>Late two-strike breaking balls hit for home runs were over the heart</span>
+          </div>
+          <div class="callout-stat">
+            <b>1 of 18</b>
+            <span>Same three relievers&rsquo; two-strike breaking balls that worked were over the heart</span>
+          </div>
+        </div>
+        <div class="filters">
+          <div class="filters__group"><span id="lab-pitcher">Pitcher</span>
+            <div class="tabs" role="group" aria-labelledby="lab-pitcher" id="filter-pitcher">
+              <button type="button" aria-pressed="true" data-value="">All</button>
+              <button type="button" aria-pressed="false" data-value="Fisher, Braydon">Fisher</button>
+              <button type="button" aria-pressed="false" data-value="Hoffman, Jeff">Hoffman</button>
+              <button type="button" aria-pressed="false" data-value="Rodr&iacute;guez, Yariel">Rodr&iacute;guez</button>
+            </div>
+          </div>
+          <div class="filters__group"><span id="lab-type">Pitch type</span>
+            <div class="tabs" role="group" aria-labelledby="lab-type" id="filter-type">
+              <button type="button" aria-pressed="true" data-value="">Both</button>
+              <button type="button" aria-pressed="false" data-value="SL">Slider</button>
+              <button type="button" aria-pressed="false" data-value="CU">Curveball</button>
+            </div>
+          </div>
+        </div>
+        <p class="status" id="map-status" aria-live="polite"></p>
+        <div class="chart" id="chart-map" style="--h:412px"></div>
+        <ul class="legend" aria-label="Legend">
+          <li><i class="key key--hr"></i>Home run, over the heart</li>
+          <li><i class="key key--heart"></i>Worked, over the heart</li>
+          <li><i class="key key--open"></i>Worked, elsewhere</li>
+        </ul>
+        <p class="panel__note">Separately from the count results, this describes four pitches and is not a test. Catcher&rsquo;s view of all 22 late two-strike breaking balls from these three relievers (circles = sliders, diamonds = curveballs, box = median zone). Toronto did not leave more two-strike breaking balls over the heart than normal (14 of 108, p&nbsp;=&nbsp;0.38), though all four hit for home runs were flatter than normal, in line with a 0.7-inch drop in late sideways break (adjusted p&nbsp;=&nbsp;0.034).</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Section 4: Tools and recommendations (charts_tools.js) ============ -->
+<section class="section" id="tools" aria-labelledby="tools-title">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="tools-title">Two prototype tools and five recommendations for the next postseason</h2>
+      <p>Both tools are worked examples, not tests. The post-game review is a film-room signal, not a pitch-calling switch.</p>
+    </div>
+
+    <article class="panel" id="card-review">
+      <div class="panel__head">
+        <h3 class="panel__title">
+          <span data-view="own">Post-game review: Toronto finished with 101 late chases against 128 expected</span>
+          <span data-view="peer" hidden>Post-game review: the gap to the other bullpens finished at &minus;7.9 points</span>
+        </h3>
+        <div class="tabs" role="group" aria-label="Choose a baseline" id="review-view">
+          <button type="button" aria-pressed="true" data-show="own">Own baseline, chases</button>
+          <button type="button" aria-pressed="false" data-show="peer">Peer gap in hindsight, pts</button>
+        </div>
+      </div>
+
+      <div class="review review--compact">
+        <div>
+          <div class="chart" id="chart-own" data-view="own" style="--h:276px"></div>
+          <div class="chart" id="chart-peer" data-view="peer" style="--h:276px" hidden></div>
+        </div>
+        <div class="review__side">
+          <div class="picker">
+            <label for="review-game">Game</label>
+            <select id="review-game"></select>
+            <div class="tabs"><button type="button" id="review-prev">Prev</button><button type="button" id="review-next">Next</button></div>
+          </div>
+          <dl class="snapshot" id="review-snapshot" aria-live="polite">
+            <div class="snapshot__item snapshot__item--primary">
+              <dt id="snap-cum-label">Through Game 6 (own baseline)</dt>
+              <dd id="snap-cum-val"></dd>
+              <p class="snapshot__sub" id="snap-cum-sub"></p>
+            </div>
+            <div class="snapshot__item">
+              <dt>This game &middot; breaking/offspeed chases</dt>
+              <dd id="snap-sec-val"></dd>
+              <p class="snapshot__sub" id="snap-sec-sub"></p>
+            </div>
+            <div class="snapshot__item">
+              <dt>This game &middot; strikes &amp; three-ball PAs</dt>
+              <dd id="snap-cnt-val"></dd>
+              <p class="snapshot__sub" id="snap-cnt-sub"></p>
+            </div>
+          </dl>
+          <p class="guard-inline"><b>Film-room signal, not a pitch-calling switch.</b> <span data-view="own">Uses each pitcher&rsquo;s own regular season, available that night.</span><span data-view="peer" hidden>Uses the other bullpens&rsquo; full postseason, known only in hindsight.</span></p>
+        </div>
+      </div>
+
+      <details class="drawer drawer--embedded" id="drawer-review-sheet">
+        <summary>Full game review sheet (all seven late-inning indicators)</summary>
+        <div class="drawer__body">
+          <div class="table-scroll">
+            <table class="data data--sheet" id="table-review">
+              <caption class="sr-only">Seven review indicators, observed and expected, for the selected game and for the postseason so far</caption>
+              <thead>
+                <tr><th scope="col" rowspan="2">Indicator, 7th inning on</th><th scope="colgroup" colspan="3">This game</th><th scope="colgroup" colspan="4" id="review-span"></th></tr>
+                <tr><th scope="col">Actual</th><th scope="col">Exp.</th><th scope="col">n</th><th scope="col">Actual</th><th scope="col">Exp.</th><th scope="col">n</th><th scope="col">Gap</th></tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <p class="panel__note">Expected values come from these pitchers&rsquo; own regular seasons. Game 6 (ALCS G2 vs. SEA) is the worked example chosen after the postseason; click any point on the chart or use the game picker above to inspect Games 1&ndash;18.</p>
+        </div>
+      </details>
+    </article>
+
+    <div class="grid grid--wide-left">
+      <article class="panel" id="card-scouting">
+        <div class="panel__head">
+          <h3 class="panel__title">Advance card: frequent late opponents had very different chase habits</h3>
+        </div>
+        <div class="filters">
+          <div class="filters__group"><span id="lab-featured">Report examples</span><div class="tabs" role="group" aria-labelledby="lab-featured" id="hitters-featured"></div></div>
+          <div class="filters__group"><span id="lab-more">Other frequent hitters</span><div class="tabs" role="group" aria-labelledby="lab-more" id="hitters-more"></div></div>
+        </div>
+        <p class="status" id="hitter-status" aria-live="polite"></p>
+        <div class="chart" id="chart-hitter" style="--h:258px"></div>
+        <ul class="legend" aria-label="Legend">
+          <li><i class="key key--heart"></i>Selected hitter</li>
+          <li><i class="key key--tick"></i>League average</li>
+        </ul>
+        <p class="panel__note">2025 regular season only, pitches seen in parentheses. Hitters are not named. The examples were picked after the postseason to show contrast, and more hitters tied at seven late plate appearances than are shown.</p>
+      </article>
+
+      <article class="panel" id="card-recommendations">
+        <div class="panel__head"><h3 class="panel__title">Five recommendations</h3></div>
+        <ol class="recs">
+          <li>
+            <b>Track chase after every game.</b>
+            <span>Use the running total as a film-room signal only.</span>
+            <details class="rec-detail"><summary>Evidence</summary><p>Late chases fell 7.9 pts below other bullpens (adjusted p&nbsp;=&nbsp;0.008), and the running drop was visible by ALCS Game 1 against each reliever&rsquo;s own regular season.</p></details>
+          </li>
+          <li>
+            <b>Stay ahead in even counts once hitters stop chasing.</b>
+            <span>Work in or near the zone at 0-0, 1-1 and 2-2; save chase pitches for ahead counts. <em>To test.</em></span>
+            <details class="rec-detail"><summary>Evidence</summary><p>Late relievers threw a ball in even counts 7.2 pts more often than peers (adjusted p&nbsp;=&nbsp;0.07; roughly 25 extra balls) and reached three balls 7.8 pts more often (adjusted p&nbsp;=&nbsp;0.13; roughly 15 extra PAs).</p></details>
+          </li>
+          <li>
+            <b>Check breaking-ball shape after each outing.</b>
+            <span>Add each reliever&rsquo;s sideways break to the post-game sheet.</span>
+            <details class="rec-detail"><summary>Evidence</summary><p>All four late two-strike home runs were flat breaking balls over the heart, and late breaking/offspeed pitches lost 0.7 in. of sideways break relative to peers (adjusted p&nbsp;=&nbsp;0.034), mostly in two relievers.</p></details>
+          </li>
+          <li>
+            <b>Judge relievers on K&minus;BB% first, with chase skill as a check.</b>
+            <span>Do not treat chase skill as a standalone predictor of postseason results.</span>
+            <details class="rec-detail"><summary>Evidence</summary><p>Regular-season chase skill carried into the postseason (slope 0.56, adjusted p&nbsp;=&nbsp;0.014), but it added little beyond regular-season K&minus;BB% in predicting postseason strikeouts minus walks (adjusted p&nbsp;=&nbsp;1.00).</p></details>
+          </li>
+          <li>
+            <b>Plan each matchup with the hitter&rsquo;s chase profile.</b>
+            <span>Put regular-season chase rates by pitch group and distance on the advance card. <em>To test.</em></span>
+            <details class="rec-detail"><summary>Evidence</summary><p>The chase drop persisted even against peers facing the same three lineups (&minus;7.4 pts, p&nbsp;=&nbsp;0.009), and frequent late opponents varied widely in where they chase (e.g. 6% to 40% on fastballs/cutters 4&ndash;9 in. outside).</p></details>
+          </li>
+        </ol>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Section 5: Audit (charts_tools.js) ============ -->
+<section class="section" id="audit" aria-labelledby="audit-title">
+  <div class="wrap">
+    <div class="section__head">
+      <h2 id="audit-title">Audit, guardrails and model validation</h2>
+      <p>All technical validation, single-reliever descriptives and full limits open below.</p>
+    </div>
+    <div class="drawers drawers--top">
+      <details class="drawer" id="audit-guardrails">
+        <summary>Four executive guardrails</summary>
+        <div class="drawer__body">
+          <ul class="guardrails" id="guardrails">
+            <li><b>Run cost is not established.</b> The overall gap was &minus;10.36 runs, but its 95% range includes zero (p&nbsp;=&nbsp;0.22).</li>
+            <li><b>Chase tracking is a review signal.</b> It points to film worth watching. It does not call pitches.</li>
+            <li><b>No reliever can be judged alone.</b> Each threw only 23 to 77 late breaking balls.</li>
+            <li><b>The home-run review is four pitches.</b> It describes where they went and does not prove a pattern.</li>
+          </ul>
+        </div>
+      </details>
+      <details class="drawer" id="audit-model">
+        <summary>Model validation on held-out postseason pitches</summary>
+        <div class="drawer__body">
+          <div class="validation">
+            <div>
+              <h3 class="drawer__title">The lasso ranks swings above takes better than the simpler model</h3>
+              <div class="chart" id="chart-roc" style="--h:310px"></div>
+            </div>
+            <div>
+              <h3 class="drawer__title">Predicted swing chances track what happened, a little low in the middle</h3>
+              <div class="chart" id="chart-calibration" style="--h:310px"></div>
+            </div>
+            <div>
+              <h3 class="drawer__title">The lasso scores best on both held-out samples</h3>
+              <div class="table-scroll"><table class="data" id="table-scores">
+                <thead><tr><th scope="col">Model</th><th scope="col">AUC</th><th scope="col">Brier</th><th scope="col">Log loss</th><th scope="col">Predicted</th><th scope="col">Actual</th></tr></thead>
+              </table></div>
+            </div>
+          </div>
+          <p class="panel__note">Both models were fit on regular-season pitches and scored on the other 11 teams&rsquo; postseason pitches outside the zone. Curves use the 5,575-pitch sample. AUC: 0.5 is a coin flip and 1 is perfect. Brier and log loss: lower is better. The main model kept 31 of 34 inputs. Its cross-validated AUC of 0.795 runs a little high because hitter habit and pitcher skill were computed before pitchers were split into folds. The postseason scores do not have this problem.</p>
+        </div>
+      </details>
+      <details class="drawer" id="audit-relievers">
+        <summary>Single relievers, description only</summary>
+        <div class="drawer__body drawer__body--split">
+          <table class="data" id="table-relievers">
+            <thead><tr><th scope="col">Reliever</th><th scope="col">Late breaking balls</th><th scope="col">Runs</th><th scope="col">p-value</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <div class="prose">
+            <p><b>These samples are too small to judge any one pitcher.</b> None of the seven results is distinguishable from zero.</p>
+            <p>Runs are from the pitcher&rsquo;s side, against his own regular-season normal and the other bullpens. Negative means runs lost. The table lists every Toronto reliever with 20 or more late breaking balls.</p>
+          </div>
+        </div>
+      </details>
+      <details class="drawer" id="audit-limits">
+        <summary>All six limits and additional checks</summary>
+        <div class="drawer__body">
+          <ol class="limits">
+            <li><b>No measurable run cost.</b> Eighteen games are too few to measure the run cost of the lost chases; the total relief run difference ranges from 28 runs worse to 7 better.</li>
+            <li><b>Bullpen-level inference only.</b> No single reliever threw enough pitches to be judged alone.</li>
+            <li><b>Postseason patience.</b> Regular-season habits cannot fully separate more patient postseason hitters from something in Toronto&rsquo;s pitches, and against the Yankees alone the drop was not clear. The flatter breaking balls did not go with fewer chases.</li>
+            <li><b>Luck and model scores.</b> A drop as large as Toronto&rsquo;s occurred in 1.6% of overlapping regular-season 18-game stretches, which measures regular-season, not postseason, variation. The cross-validated AUC is slightly optimistic; the postseason test is not.</li>
+            <li><b>Post hoc splits and small samples.</b> The late-inning, pitch-class and distance splits were chosen during exploration, and no distance band survives the correction alone. The home-run review rests on four pitches, the additional pitch-shape and chase-skill checks were added after the main analysis, and the review-sheet game and scouting-card hitters were chosen after the playoffs as examples. Pitch movement comes from each park&rsquo;s tracking system, so small differences between parks may affect the pitch-shape check.</li>
+            <li><b>Associations, not causes.</b> The data are observational, so the recommendations are only suggestions to test.</li>
+          </ol>
+          <div class="prose prose--wide">
+            <h3 class="drawer__title">Additional checks (Appendix D)</h3>
+            <p>Flatter breaking balls did not go with fewer chases (p&nbsp;=&nbsp;0.22). The chase drop was similar on first looks (&minus;8.2 pts, p&nbsp;=&nbsp;0.009) and in repeat matchups (&minus;7.4 pts, p&nbsp;=&nbsp;0.05), with no clear difference between them (p&nbsp;=&nbsp;0.87). Chase skill persisted within the regular season (r&nbsp;=&nbsp;0.45) and into the postseason (slope 0.56, adjusted p&nbsp;=&nbsp;0.014), but it added little beyond K&minus;BB% (adjusted p&nbsp;=&nbsp;1.00).</p>
+          </div>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__row">
+    <p>Pitch data: 14,096 pitches from 47 postseason games and 712,528 pitches from 2,430 regular-season games, 2025. All conclusions come from postseason pitches. The regular season sets what is normal.</p>
+    <p>MATH 6650 Final Project (Fall 2026) &middot; Marko Holowatsky, Ali Raza Zaidi, Xisheng Huang. Independent analysis. Not affiliated with or endorsed by the Toronto Blue Jays or Major League Baseball.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<script src="./data/dashboard_data.js"></script>
+<script src="./charts_findings.js"></script>
+<script src="./charts_tools.js"></script>
+</body>
+</html>
